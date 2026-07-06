@@ -1,0 +1,147 @@
+/* 전체 배경에 부드러운 그라데이션 적용 */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* 메인 컨테이너 */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* 타이틀 스타일 */
+h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* 검색창 영역 */
+.search-box {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+/* Glassmorphic 인풋창 */
+input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #333;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* 검색 버튼 */
+button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 15px;
+  background: #fff;
+  color: #4a90e2;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #4a90e2;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.3);
+}
+
+/* ✨ 유리 테두리 날씨 카드 (Glassmorphism 핵심) */
+.weather-card {
+  width: 100%;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.2); /* 반투명 흰색 */
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.4); /* 유리 테두리 효과 */
+  backdrop-filter: blur(15px); /* 배경 흐림 효과 */
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.weather-card h2 {
+  font-size: 1.8rem;
+  margin: 0 0 15px 0;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 날씨 상태 (이모지 크기 키우기) */
+.weather-status {
+  font-size: 3.5rem;
+  margin: 15px 0;
+}
+
+/* 기온 스타일 */
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff;
+  margin: 10px 0;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 습도 등 상세 정보 */
+.humidity {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 15px;
+  font-weight: 500;
+}
+/* 날씨 카드 내부 글자 가독성 업그레이드 */
+.weather-card h2 {
+  color: #ffffff !important;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+.weather-card p {
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.humidity {
+  color: rgba(255, 255, 255, 0.9) !important;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 16px;
+  border-radius: 12px;
+  display: inline-block;
+}
